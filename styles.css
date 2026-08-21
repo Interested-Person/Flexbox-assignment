@@ -1,0 +1,221 @@
+body {
+    font-family: "Roboto";
+    margin: 0;
+    color: white;
+}
+
+.page {
+    height:100%;
+    width: 100%;
+}
+
+
+/* HEADER */
+.header {
+    background-color: #1F2937;
+    height: 50vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+    padding-right: 10%;
+    gap:30px;
+}
+
+.headerlinks {
+    min-height: 0;
+    display: flex;
+    /* background-color: blue; */
+    flex: 0.3;
+    align-items: center;
+}
+.headerlinkslogo{
+    display: flex;
+    height:100%;
+    width:100%;
+    /* background-color: orange; */
+    flex:1;
+    min-height: 0;
+}
+.headerlinkslogo img{
+    height:100%;
+    width: 100%;
+    object-fit: contain;
+    object-position: left;
+}
+.headerlinkslinks{
+    /* background-color: orangered; */
+    display: flex;
+    flex:1;
+    justify-content: right;
+    gap:30px;
+}
+.headerlinkslinks div{
+    
+}
+.headercontent {
+    display: flex;
+    /* background-color: green; */
+    flex: 1;
+    min-height: 0;
+    
+}
+
+.headercontenttext {
+    display: flex;
+    flex-direction: column;
+    /* background-color: red; */
+    flex: 1;
+}
+.headercontenttext .heading{
+    font-size: 48;
+
+}
+.headercontenttext .subtext{
+    font-size:20;
+}
+.headercontenttext .signup button{
+    background-color: #3882F6;
+    border-radius: 7px;
+    padding: 3px;
+    color: white;
+    padding-left: 15px;
+    padding-right:15px;
+}
+.headercontentimg { 
+    /* background-color: violet; */
+    flex: 1;
+    min-height: 0;
+}
+.headercontentimg img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+/* HEADER ENDS */
+
+/* TEXT 1 */
+.info1{
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    height:50vh;
+}
+.info1heading{
+    display: flex;
+    flex:1.2;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    font-size: 38;
+    font-weight:500 ;
+}
+.info1illustrations{
+    padding-left:10%;
+    padding-right:10%;
+    height: 100%;
+    min-height: 0;
+    display: flex;
+    flex:3;
+}
+.info1illustrationsimg {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height:100%;
+    min-height: 0;
+    flex:1;
+}
+.info1illustrationsimg img{
+        height: 90%;
+    width: 100%;
+    object-fit: contain;
+}
+.info1illustrationsimgcaption{
+    color:black;
+}
+.info1padding{
+    flex:0.6;
+}
+/* 
+INFO 1 */
+
+/* TESTIMONIAL */
+.testimonial{
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    min-height: 0;
+    height:50vh;
+    background-color: #E5E7EB;
+    padding-left:20%;
+    padding-right:20%;
+}
+.testimonialquote{
+    color:black;
+    font-size: 36;
+    /* text-align: center; */
+    font-style: italic;
+    font-weight: 200;
+}
+.testimonialauthor{
+    color:black;
+    font-size: 22;
+    text-align: right;
+}
+
+/* TESTIMONIAL */
+
+/* INFO2 */
+.info2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 0;
+    height: 50vh;
+}
+.calltoaction{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:100px;
+    background-color: #3882F6;
+    height:50%;
+    width:70%;
+    border-radius: 20px;
+}
+.calltoactionmaintext{
+    font-size: 28;
+}
+.calltoactionsubtext{
+
+}
+.calltoactionsignup{
+
+}
+.calltoactionsignup button{
+    border: 2px solid white;
+    background-color: #3882F6 ;
+    color:white;
+    border-radius: 10px;
+    padding:5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: larger;
+}
+
+/* INFO2 */
+
+/* FOOTER */
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:10vh;
+    background-color: #1F2937;
+}
+.footertext{
+    font-weight: 200;
+}
